@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { FiGithub, FiLinkedin, FiMenu, FiX } from "react-icons/fi";
+import { FiGithub, FiInstagram, FiLinkedin, FiMenu, FiX } from "react-icons/fi";
 import { logAmplitudeEvent } from "../lib/analytics";
 import { scrollToSection } from "../lib/scroll";
 import ThemeToggle from "./ThemeToggle";
@@ -66,6 +66,16 @@ const Navbar = () => {
           >
             <FiLinkedin size={18} />
           </a>
+          <a
+            href="https://www.instagram.com/deanmayne"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Instagram"
+            className="text-muted transition-colors hover:text-accent"
+            onClick={() => logAmplitudeEvent("navbar:instagramlink:click")}
+          >
+            <FiInstagram size={18} />
+          </a>
           <ThemeToggle />
         </div>
 
@@ -115,6 +125,15 @@ const Navbar = () => {
               className="text-muted hover:text-accent"
             >
               <FiLinkedin size={18} />
+            </a>
+            <a
+              href="https://www.instagram.com/deanmayne"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              className="text-muted hover:text-accent"
+            >
+              <FiInstagram size={18} />
             </a>
           </div>
         </div>

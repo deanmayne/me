@@ -1,5 +1,5 @@
 import React from "react";
-import { FiGithub, FiLinkedin } from "react-icons/fi";
+import { FiGithub, FiInstagram, FiLinkedin } from "react-icons/fi";
 import { logAmplitudeEvent } from "../lib/analytics";
 import ContactReveal from "./ContactReveal";
 
@@ -29,6 +29,16 @@ const Footer = () => (
         onClick={() => logAmplitudeEvent("footer:linkedinlink:click")}
       >
         <FiLinkedin size={18} />
+      </a>
+      <a
+        href="https://www.instagram.com/deanmayne"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Instagram"
+        className={ICON_CLASS}
+        onClick={() => logAmplitudeEvent("footer:instagramlink:click")}
+      >
+        <FiInstagram size={18} />
       </a>
     </div>
     <p className="mt-4 text-center text-xs text-muted">
