@@ -35,4 +35,5 @@ export const MICHELIN_LIST = [
     stars: 1,
     url: "https://pramerlandthewolf.com/",
   },
+  { name: "Emeril's", stars: 2, url: "https://emerilsrestaurant.com/" },
 ];
