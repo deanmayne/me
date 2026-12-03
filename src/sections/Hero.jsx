@@ -1,5 +1,7 @@
 import React from "react";
+import { FaStar } from "react-icons/fa";
 import SectionReveal from "../components/SectionReveal";
+import { MICHELIN_LIST } from "../data/michelin";
 import { logAmplitudeEvent } from "../lib/analytics";
 import { scrollToSection } from "../lib/scroll";
 
@@ -24,7 +26,19 @@ const Hero = () => (
           Hello Alpha
         </a>
         , a virtual care platform for women's health. Before software, I
-        spent years in fashion supply chain and inventory planning.
+        spent years in fashion supply chain and inventory planning. Off the
+        clock, I'm slowly eating my way through the{" "}
+        <a
+          href="#michelin"
+          className="font-medium text-text underline decoration-accent underline-offset-4 hover:text-accent"
+          onClick={(e) => {
+            scrollToSection(e, "michelin");
+            logAmplitudeEvent("homepage:michelinlink:click");
+          }}
+        >
+          Michelin guide
+        </a>
+        .
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
         <a
@@ -43,6 +57,17 @@ const Hero = () => (
           }}
         >
           View resume
+        </a>
+        <a
+          href="#michelin"
+          className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold text-text transition-colors hover:border-accent hover:text-accent"
+          onClick={(e) => {
+            scrollToSection(e, "michelin");
+            logAmplitudeEvent("homepage:michelinlink:click");
+          }}
+        >
+          <FaStar size={14} color="#c0392b" aria-hidden="true" />
+          {MICHELIN_LIST.length} Michelin spots and counting
         </a>
       </div>
     </SectionReveal>
