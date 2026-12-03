@@ -36,4 +36,11 @@ export const MICHELIN_LIST = [
     url: "https://pramerlandthewolf.com/",
   },
   { name: "Emeril's", stars: 2, url: "https://emerilsrestaurant.com/" },
+  // No official site found for Gaba or La Once Mil — linking Michelin / Instagram.
+  {
+    name: "Gaba",
+    stars: 1,
+    url: "https://guide.michelin.com/us/en/ciudad-de-mexico/cuauhtemoc_1995126/restaurant/gaba",
+  },
+  { name: "La Once Mil", stars: 1, url: "https://www.instagram.com/tacoslaoncemil/" },
 ];
