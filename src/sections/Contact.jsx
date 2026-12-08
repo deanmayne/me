@@ -14,7 +14,7 @@ const Contact = () => (
         Get in touch
       </h2>
       <p className="mx-auto mt-4 max-w-md text-2xl font-medium leading-snug text-text sm:text-3xl">
-        Always happy to talk engineering, partnerships, or non-profit work.
+        Always happy to talk engineering, partnerships, non-profit work, or food and wine.
       </p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
         <ContactReveal
