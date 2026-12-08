@@ -37,7 +37,6 @@ export const MICHELIN_LIST = [
   },
   { name: "Emeril's", stars: 2, url: "https://emerilsrestaurant.com/" },
   { name: "Gaba", stars: 1, url: "https://gabarestaurante.com" },
-  { name: "Masala y Maíz", stars: 1, url: "https://www.masalaymaiz.com/" },
-  // No official site — linking Instagram.
   { name: "La Once Mil", stars: 1, url: "https://www.instagram.com/tacoslaoncemil/" },
+  { name: "Masala y Maíz", stars: 1, url: "https://www.masalaymaiz.com/" },
 ];
