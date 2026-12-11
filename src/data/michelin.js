@@ -40,4 +40,6 @@ export const MICHELIN_LIST = [
   { name: "Máximo Bistrot", stars: 1, url: "https://www.maximobistrot.com.mx/" },
   { name: "La Once Mil", stars: 1, url: "https://www.instagram.com/tacoslaoncemil/" },
   { name: "Masala y Maíz", stars: 1, url: "https://www.masalaymaiz.com/" },
+  { name: "Pujol", stars: 2, url: "https://pujol.com.mx/" },
+  { name: "Quintonil", stars: 2, url: "https://quintonil.com/" },
 ];
